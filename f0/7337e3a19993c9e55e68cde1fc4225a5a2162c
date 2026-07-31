@@ -1,0 +1,21 @@
+src/transport/smtp/client/async_connection.rs
+  s_f44f6a4cf547e2::t_b8b62fc6ef0fb1 386
+src/transport/smtp/client/connection.rs
+  s_f44f6a4cf547e2::t_c56367b9d2a831 305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "f07337e3a19993c9e55e68cde1fc4225a5a2162c",
+  "prompts": {},
+  "sessions": {
+    "s_f44f6a4cf547e2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_250758c5dffeDcQu7rWYQ5z4CA",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "André Cruz <acruz@cloudflare.com>"
+    }
+  }
+}
